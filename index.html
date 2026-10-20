@@ -388,8 +388,11 @@ footer a{color:var(--verde);text-decoration:underline}
 function ativarVideo(el){const frame=el.closest('.phone-frame');const media=frame.querySelector('video,iframe');if(media.tagName==='VIDEO'){media.muted=false;media.play();}else{media.style.pointerEvents='auto';}el.style.display='none';}
 function toggleFaq(btn){const item=btn.closest('.faq-item');const aberto=item.classList.contains('aberto');document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('aberto'));if(!aberto)item.classList.add('aberto');}
 </script>
-<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1102786345468996');fbq('track','PageView');</script>
-<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1102786345468996&ev=PageView&noscript=1"/></noscript>
+<script>
+(function(s,e,n,t,i){s[n]=s[n]||function(){(s[n].q=s[n].q||[]).push(arguments)};
+var js=e.createElement('script');js.async=1;js.src=t+'?tid='+i;
+e.head.appendChild(js)})(window,document,'sentinel','https://track.videosfalantes.online/api/t/tracker.js','7516c398-31c7-4be4-8f02-70f8de1892ac');
+</script>
 <script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-xcod-sck data-utmify-prevent-subids async defer></script>
 
 <script>
