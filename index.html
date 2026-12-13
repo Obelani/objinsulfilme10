@@ -166,6 +166,11 @@ footer a{color:var(--verde);text-decoration:underline}
 @media(max-width:640px){.depo-card-mini{width:78vw}}
 .btn-cta.verde,.btn-sim,.btn-sim-final{color:#fff!important}
 .nicho-badge,.plano-badge,.check-icon,.item-check,.p-check,.v-check,.passo-numero{color:#fff}
+.zap3{container-type:inline-size;max-width:900px;margin:0 auto;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}
+.zap3-track{display:flex;width:max-content;animation:zap3 40s linear infinite}
+.zap3-track img{width:calc((100cqw - 32px)/3);margin-right:16px;aspect-ratio:9/16;object-fit:contain;background:#fff;border:1px solid #e5e7eb;border-radius:18px;display:block}
+@keyframes zap3{to{transform:translateX(-50%)}}
+@media(max-width:640px){.zap3-track{animation-duration:30s}.zap3-track img{width:62cqw;margin-right:12px}}
 </style>
 </head>
 <body>
@@ -292,13 +297,26 @@ footer a{color:var(--verde);text-decoration:underline}
 
 <section class="secao bg-branco">
   <div class="container">
-    <h2 class="secao-titulo">VEJA OS RESULTADOS DE QUEM <span class="destaque">COMEÇOU A USAR</span> OBJETOS FALANTES</h2>
-    <p class="secao-sub">Profissionais de diferentes segmentos já estão usando nossos pacotes para chamar atenção nas redes sociais, gerar conversas no WhatsApp e conquistar novos clientes.</p>
-    <div class="phone-video-grid">
-    <div class="phone-card"><div class="phone-frame"><div class="phone-notch"></div><div class="video-host"><video src="depoimento-1.mp4" width="100%" height="100%" style="aspect-ratio:9/16;object-fit:cover;" playsinline preload="metadata" controls controlsList="nodownload nofullscreen noplaybackrate noremoteplayback" disablePictureInPicture oncontextmenu="return false;"></video></div><div class="tap-center" onclick="ativarVideo(this)"></div></div></div>
-    <div class="phone-card"><div class="phone-frame"><div class="phone-notch"></div><div class="video-host"><video src="depoimento-2.mp4" width="100%" height="100%" style="aspect-ratio:9/16;object-fit:cover;" playsinline preload="metadata" controls controlsList="nodownload nofullscreen noplaybackrate noremoteplayback" disablePictureInPicture oncontextmenu="return false;"></video></div><div class="tap-center" onclick="ativarVideo(this)"></div></div></div>
-    <div class="phone-card"><div class="phone-frame"><div class="phone-notch"></div><div class="video-host"><video src="depoimento-3.mp4" width="100%" height="100%" style="aspect-ratio:9/16;object-fit:cover;" playsinline preload="metadata" controls controlsList="nodownload nofullscreen noplaybackrate noremoteplayback" disablePictureInPicture oncontextmenu="return false;"></video></div><div class="tap-center" onclick="ativarVideo(this)"></div></div></div>
-    </div>
+    <h2 class="secao-titulo">Veja o Que Estão <span class="destaque">Falando</span></h2>
+    <p class="secao-sub">Conversas de quem já usa o pacote</p>
+    <div class="zap3"><div class="zap3-track">
+      <img src="zap_1.webp" alt="Depoimento de cliente no WhatsApp 1" width="366" height="632">
+      <img src="zap_2.webp" alt="Depoimento de cliente no WhatsApp 2" width="366" height="632">
+      <img src="zap_3.webp" alt="Depoimento de cliente no WhatsApp 3" width="366" height="632">
+      <img src="zap_4.webp" alt="Depoimento de cliente no WhatsApp 4" width="366" height="632">
+      <img src="zap_5.webp" alt="Depoimento de cliente no WhatsApp 5" width="366" height="632">
+      <img src="zap_6.webp" alt="Depoimento de cliente no WhatsApp 6" width="366" height="632">
+      <img src="zap_7.webp" alt="Depoimento de cliente no WhatsApp 7" width="366" height="632">
+      <img src="zap_8.webp" alt="Depoimento de cliente no WhatsApp 8" width="366" height="632">
+      <img src="zap_1.webp" alt="" aria-hidden="true" width="366" height="632">
+      <img src="zap_2.webp" alt="" aria-hidden="true" width="366" height="632">
+      <img src="zap_3.webp" alt="" aria-hidden="true" width="366" height="632">
+      <img src="zap_4.webp" alt="" aria-hidden="true" width="366" height="632">
+      <img src="zap_5.webp" alt="" aria-hidden="true" width="366" height="632">
+      <img src="zap_6.webp" alt="" aria-hidden="true" width="366" height="632">
+      <img src="zap_7.webp" alt="" aria-hidden="true" width="366" height="632">
+      <img src="zap_8.webp" alt="" aria-hidden="true" width="366" height="632">
+    </div></div>
   </div>
 </section>
 
